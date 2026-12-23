@@ -1,0 +1,140 @@
+{"level": -1, "seed": 0, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R6473"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 1, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R1353"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 2, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R2265"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 3, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R5301"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 4, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R2042"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 5, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R2009"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 6, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R5157"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 7, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R2254"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 8, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R5085"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 9, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R1896"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 10, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R8595"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 11, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R8572"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 12, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R5423"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 13, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R6200"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 14, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R3194"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 15, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R1863"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 16, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R7255"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 17, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R5485"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 18, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B01", "B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R2821"], "paid_twice": [], "unknown_payment": []}}
+{"level": -1, "seed": 19, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R8274"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 0, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02", "B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R8887"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 1, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02", "B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R7246"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 2, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R9131"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 3, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R7174"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 4, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R5162"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 5, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R8669"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 6, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R3994"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 7, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02", "B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R1975"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 8, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02", "B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R5625"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 9, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R6156"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 10, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R2455"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 11, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R3030"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 12, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R8373"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 13, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R1886"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 14, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R6353"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 15, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R7405"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 16, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R8128"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 17, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": ["B02"], "unknown_payment": []}, "truth": {"unpaid": [], "wrong_amount": ["R4104"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 18, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B03"]}, "truth": {"unpaid": [], "wrong_amount": ["R1389"], "paid_twice": [], "unknown_payment": []}}
+{"level": 0, "seed": 19, "answer": {"unpaid": [], "wrong_amount": [], "paid_twice": [], "unknown_payment": ["B02"]}, "truth": {"unpaid": [], "wrong_amount": ["R8606"], "paid_twice": [], "unknown_payment": []}}
+{"judge": "flipped", "seed": 0, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 0, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 1, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 1, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 2, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 2, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 3, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 3, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 4, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 4, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 5, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 5, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 6, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 6, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 7, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 7, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 8, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 8, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 9, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 9, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 10, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 10, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 11, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 11, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 12, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 12, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 13, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 13, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 14, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 14, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 15, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 15, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 16, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 16, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 17, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 17, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 18, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 18, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 19, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 19, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 20, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 20, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 21, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 21, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 22, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 22, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 23, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 23, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 24, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 24, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 25, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 25, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 26, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 26, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 27, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 27, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 28, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 28, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 29, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 29, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 30, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 30, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 31, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 31, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 32, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 32, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 33, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 33, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 34, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 34, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 35, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 35, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 36, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 36, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 37, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 37, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 38, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 38, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 39, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 39, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 40, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 40, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 41, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 41, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 42, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 42, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 43, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 43, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 44, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 44, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 45, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 45, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 46, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 46, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 47, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 47, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 48, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 48, "planted": false, "said": "CORRECT"}
+{"judge": "flipped", "seed": 49, "planted": true, "said": "CORRECT"}
+{"judge": "flipped", "seed": 49, "planted": false, "said": "CORRECT"}

@@ -1,0 +1,7 @@
+200 tasks per level
+level  solvable  same text  shapes  empty  only_missing  two_lines_is_twice  equal_is_twice  never_adds  guess
+    1   200/200          0       1     0%            0%                  0%              0%          0%    28%
+    2   200/200          0       5     0%            0%                  0%              0%          0%    32%
+    3   200/200          0      15     0%            0%                  0%              0%          0%    27%
+    4   200/200          0      33     0%            0%                  0%              0%          0%    16%
+    5   200/200          0      76     0%            0%                  0%              0%          0%    12%
